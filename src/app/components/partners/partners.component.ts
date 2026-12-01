@@ -33,11 +33,7 @@ export class PartnersComponent {
       logo: 'https://a.assecobs.com/_res_/akustyk/img/logo/dsppa_logo.png',
       alt: 'МӨНӨС logo',
     },
-    {
-      name: 'MBA',
-      logo: 'https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Hikvision_logo.svg/1200px-Hikvision_logo.svg.png',
-      alt: 'MBA logo',
-    },
+
     {
       name: 'lenovo',
       logo: 'https://computerrepair.today/wp-content/uploads/2025/04/Lenovo-Logo-Transparent-PNG.png',
@@ -45,7 +41,7 @@ export class PartnersComponent {
     },
     {
       name: 'Canon',
-      logo: 'https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Canon_wordmark.svg/2560px-Canon_wordmark.svg.png',
+      logo: 'https://cdn.freebiesupply.com/images/large/2x/canon-inc.-logo-png-transparent.png',
       alt: 'Canon logo',
     },
 
@@ -56,7 +52,7 @@ export class PartnersComponent {
     },
     {
       name: 'Epson',
-      logo: 'https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Epson_logo.svg/2560px-Epson_logo.svg.png', // эсвэл .png хувилбар
+      logo: 'https://cdn.freebiesupply.com/logos/large/2x/epson-logo-png-transparent.png', // эсвэл .png хувилбар
       alt: 'Epson logo',
     },
     {
